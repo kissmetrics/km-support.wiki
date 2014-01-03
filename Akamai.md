@@ -1,0 +1,1 @@
+Having akamai cache a page with an 'identify' call may be dangerous in identifying many people with the same ID.
